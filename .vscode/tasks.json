@@ -1,0 +1,59 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "cppbuild",
+            "label": "Build wxWidgets App",
+            "command": "C:/msys64/mingw64/bin/g++.exe",
+            "args": [
+                "-g",
+                "${file}",
+                "-o",
+                "${fileDirname}\\${fileBasenameNoExtension}.exe",
+                "-IC:/wxWidgets-3.3.4/include",
+                "-IC:/wxWidgets-3.3.4/lib/gcc_lib/mswu",
+                "-LC:/wxWidgets-3.3.4/lib/gcc_lib",
+                "-D__WXMSW__",
+                "-DUNICODE",
+                "-D_UNICODE",
+                "-lwxmsw33u_core",
+                "-lwxbase33u",
+                "-lwxpng",
+                "-lwxzlib",
+                "-lwxjpeg",
+                "-lwxtiff",
+                "-lwxregexu",
+                "-lkernel32",
+                "-luser32",
+                "-lgdi32",
+                "-lgdiplus",
+                "-lmsimg32",
+                "-lcomdlg32",
+                "-lwinspool",
+                "-lwinmm",
+                "-lshell32",
+                "-lshlwapi",
+                "-lcomctl32",
+                "-lole32",
+                "-loleaut32",
+                "-luuid",
+                "-lrpcrt4",
+                "-ladvapi32",
+                "-lversion",
+                "-lws2_32",
+                "-lwininet",
+                "-loleacc",
+                "-luxtheme",
+                "-mwindows"
+            ],
+            "options": {
+                "cwd": "C:/msys64/mingw64/bin"
+            },
+            "problemMatcher": ["$gcc"],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ]
+}
