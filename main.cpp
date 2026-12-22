@@ -1,6 +1,3 @@
-// Polynomial Calculator - Linked List + Win32 GUI (ملف واحد، من غير Qt)
-// Build: g++ main.cpp -o polycalc.exe -mwindows -static
-
 #include <windows.h>
 #include <cmath>
 #include <cstdlib>
